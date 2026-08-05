@@ -1,0 +1,50 @@
+{
+  "customers": [
+    {
+      "id": "1",
+      "name": "John Smith",
+      "email": "johnsmith@gmail.com",
+      "phone": "9876543210",
+      "company": "Tech Solutions",
+      "status": "Completed",
+      "city": "",
+      "notes": ""
+    },
+    {
+      "id": "2",
+      "name": "Sarah Williams",
+      "email": "sarah@gmail.com",
+      "phone": "8765432109",
+      "company": "Creative Studio",
+      "status": "Inactive"
+    },
+    {
+      "id": "3",
+      "name": "Michael Brown",
+      "email": "michael@gmail.com",
+      "phone": "7654321098",
+      "company": "Digital World",
+      "status": "Active"
+    },
+    {
+      "id": "4",
+      "name": "Emma Davis",
+      "email": "emma@gmail.com",
+      "phone": "6543210987",
+      "company": "Marketing Hub",
+      "status": "Pending"
+    },
+    {
+      "name": "Customer",
+      "email": "customer@gmail.com",
+      "phone": "8188188818",
+      "company": "Premium",
+      "city": "Calicut",
+      "status": "Called",
+      "notes": "Additional certificates\n",
+      "createdAt": "2026-08-05",
+      "id": "jQhnvdQ_wsI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
